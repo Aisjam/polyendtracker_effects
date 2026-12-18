@@ -34,8 +34,12 @@ Whether you download the free sounds, buy a pack, share the project or simply ma
 
 1. Use firmware with CE's `.ptfx` Sample Editor support. If you need to install or update it, start with the [Polyend Tracker CE project and its firmware instructions](https://github.com/polyend/tracker-ce). Choose the firmware for your Tracker model; this collection is aimed at the original Tracker.
 2. Download this repository using **Code → Download ZIP**, then unzip it.
-3. Open [Generators](Generators) or [Effects](Effects). Copy the `.ptfx` files you want into an `Effects` folder at the root of your Tracker's SD card. You can use subfolders to keep them tidy.
-4. Put the card back in the Tracker. Open **Sample Editor**, go to the effect list, you will see them there.
+3. Open [Generators](Effects/Generators) or [Effects](Effects) and copy the compiled `.ptfx` files to your Tracker's SD card:
+   - **CE 1.1.0 and 1.1.1:** Copy them to `/System/Effects/`. You can organise them in subfolders.
+   - **CE 1.0.0:** Copy them to `/Effects/` at the root of the card.
+4. Put the card back in your Tracker and open the **Sample Editor** effect list.
+   - **CE 1.1.0 and 1.1.1:** Choose **Load Effect...** at the bottom of the list, then browse to the `.ptfx` file.
+   - **CE 1.0.0:** Choose the plugin directly from the effect list.
 5. For a generator, start with an empty instrument slot. Set its controls, listen with **Preview**, then choose **Apply**. For an effect or converter, load a sample first.
 6. Save the sound as a sample or instrument when you are happy with it.
 
@@ -90,7 +94,7 @@ Choose these for basses, leads, pads, textures and sound design. WT generators b
 
 ### OSC
 
-File: [`Gen_01_OSC.ptfx`](Generators/Synth/Gen_01_OSC.ptfx)
+File: [`Gen_01_OSC.ptfx`](Effects/Generators/Synth/Gen_01_OSC.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). A single cycle is very small; longer sample settings take more work.
 
@@ -129,7 +133,7 @@ File: [`Gen_01_OSC.ptfx`](Generators/Synth/Gen_01_OSC.ptfx)
 
 ### OSC WT
 
-File: [`Gen_02_OSC_WT.ptfx`](Generators/Synth/Gen_02_OSC_WT.ptfx)
+File: [`Gen_02_OSC_WT.ptfx`](Effects/Generators/Synth/Gen_02_OSC_WT.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -162,7 +166,7 @@ File: [`Gen_02_OSC_WT.ptfx`](Generators/Synth/Gen_02_OSC_WT.ptfx)
 
 ### PWM WT
 
-File: [`Gen_03_PWM_WT.ptfx`](Generators/Synth/Gen_03_PWM_WT.ptfx)
+File: [`Gen_03_PWM_WT.ptfx`](Effects/Generators/Synth/Gen_03_PWM_WT.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -192,7 +196,7 @@ File: [`Gen_03_PWM_WT.ptfx`](Generators/Synth/Gen_03_PWM_WT.ptfx)
 
 ### FM WT
 
-File: [`Gen_04_FM_WT.ptfx`](Generators/Synth/Gen_04_FM_WT.ptfx)
+File: [`Gen_04_FM_WT.ptfx`](Effects/Generators/Synth/Gen_04_FM_WT.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -234,7 +238,7 @@ File: [`Gen_04_FM_WT.ptfx`](Generators/Synth/Gen_04_FM_WT.ptfx)
 
 ### PHASE WT
 
-File: [`Gen_05_PHASE_WT.ptfx`](Generators/Synth/Gen_05_PHASE_WT.ptfx)
+File: [`Gen_05_PHASE_WT.ptfx`](Effects/Generators/Synth/Gen_05_PHASE_WT.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -276,7 +280,7 @@ File: [`Gen_05_PHASE_WT.ptfx`](Generators/Synth/Gen_05_PHASE_WT.ptfx)
 
 ### ACID WT
 
-File: [`Gen_06_ACID_WT.ptfx`](Generators/Synth/Gen_06_ACID_WT.ptfx)
+File: [`Gen_06_ACID_WT.ptfx`](Effects/Generators/Synth/Gen_06_ACID_WT.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -309,7 +313,7 @@ File: [`Gen_06_ACID_WT.ptfx`](Generators/Synth/Gen_06_ACID_WT.ptfx)
 
 ### SYNC WT
 
-File: [`Gen_07_SYNC_WT.ptfx`](Generators/Synth/Gen_07_SYNC_WT.ptfx)
+File: [`Gen_07_SYNC_WT.ptfx`](Effects/Generators/Synth/Gen_07_SYNC_WT.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -348,7 +352,7 @@ File: [`Gen_07_SYNC_WT.ptfx`](Generators/Synth/Gen_07_SYNC_WT.ptfx)
 
 ### WAV WT
 
-File: [`Gen_08_WAV_WT.ptfx`](Generators/Synth/Gen_08_WAV_WT.ptfx)
+File: [`Gen_08_WAV_WT.ptfx`](Effects/Generators/Synth/Gen_08_WAV_WT.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -390,7 +394,7 @@ File: [`Gen_08_WAV_WT.ptfx`](Generators/Synth/Gen_08_WAV_WT.ptfx)
 
 ### STRING
 
-File: [`Gen_09_STRING.ptfx`](Generators/Synth/Gen_09_STRING.ptfx)
+File: [`Gen_09_STRING.ptfx`](Effects/Generators/Synth/Gen_09_STRING.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -429,7 +433,7 @@ File: [`Gen_09_STRING.ptfx`](Generators/Synth/Gen_09_STRING.ptfx)
 
 ### NOISE
 
-File: [`Gen_10_NOISE.ptfx`](Generators/Synth/Gen_10_NOISE.ptfx)
+File: [`Gen_10_NOISE.ptfx`](Effects/Generators/Synth/Gen_10_NOISE.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -462,7 +466,7 @@ File: [`Gen_10_NOISE.ptfx`](Generators/Synth/Gen_10_NOISE.ptfx)
 
 ### BUZZ
 
-File: [`Gen_11_BUZZ.ptfx`](Generators/Synth/Gen_11_BUZZ.ptfx)
+File: [`Gen_11_BUZZ.ptfx`](Effects/Generators/Synth/Gen_11_BUZZ.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -501,7 +505,7 @@ File: [`Gen_11_BUZZ.ptfx`](Generators/Synth/Gen_11_BUZZ.ptfx)
 
 ### UNISON
 
-File: [`Gen_12_UNISON.ptfx`](Generators/Synth/Gen_12_UNISON.ptfx)
+File: [`Gen_12_UNISON.ptfx`](Effects/Generators/Synth/Gen_12_UNISON.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Layered oscillators and longer samples increase the work.
 
@@ -540,7 +544,7 @@ File: [`Gen_12_UNISON.ptfx`](Generators/Synth/Gen_12_UNISON.ptfx)
 
 ### FOLD WT
 
-File: [`Gen_13_FOLD_WT.ptfx`](Generators/Synth/Gen_13_FOLD_WT.ptfx)
+File: [`Gen_13_FOLD_WT.ptfx`](Effects/Generators/Synth/Gen_13_FOLD_WT.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -572,7 +576,7 @@ File: [`Gen_13_FOLD_WT.ptfx`](Generators/Synth/Gen_13_FOLD_WT.ptfx)
 
 ### STRUCK
 
-File: [`Gen_14_STRUCK.ptfx`](Generators/Synth/Gen_14_STRUCK.ptfx)
+File: [`Gen_14_STRUCK.ptfx`](Effects/Generators/Synth/Gen_14_STRUCK.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -596,7 +600,7 @@ File: [`Gen_14_STRUCK.ptfx`](Generators/Synth/Gen_14_STRUCK.ptfx)
 
 ### FORMANT WT
 
-File: [`Gen_15_FORMANT_WT.ptfx`](Generators/Synth/Gen_15_FORMANT_WT.ptfx)
+File: [`Gen_15_FORMANT_WT.ptfx`](Effects/Generators/Synth/Gen_15_FORMANT_WT.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -629,7 +633,7 @@ File: [`Gen_15_FORMANT_WT.ptfx`](Generators/Synth/Gen_15_FORMANT_WT.ptfx)
 
 ### SUNSOFT
 
-File: [`Gen_16_SUNSOFT.ptfx`](Generators/Synth/Gen_16_SUNSOFT.ptfx)
+File: [`Gen_16_SUNSOFT.ptfx`](Effects/Generators/Synth/Gen_16_SUNSOFT.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -652,7 +656,7 @@ File: [`Gen_16_SUNSOFT.ptfx`](Generators/Synth/Gen_16_SUNSOFT.ptfx)
 
 ### DONK
 
-File: [`Gen_17_DONK.ptfx`](Generators/Synth/Gen_17_DONK.ptfx)
+File: [`Gen_17_DONK.ptfx`](Effects/Generators/Synth/Gen_17_DONK.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Longer generated samples and more complex models increase the work.
 
@@ -691,7 +695,7 @@ File: [`Gen_17_DONK.ptfx`](Generators/Synth/Gen_17_DONK.ptfx)
 
 ### HOOVER
 
-File: [`Gen_18_HOOVER.ptfx`](Generators/Synth/Gen_18_HOOVER.ptfx)
+File: [`Gen_18_HOOVER.ptfx`](Effects/Generators/Synth/Gen_18_HOOVER.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ ☕ (5/5)** — provisional allowance: about 1–3 minutes or longer; see the [coffee guide](#generation-time-the-coffee-guide). Layered oscillators and longer samples increase the work.
 
@@ -731,7 +735,7 @@ File: [`Gen_18_HOOVER.ptfx`](Generators/Synth/Gen_18_HOOVER.ptfx)
 
 ### NEURO WT
 
-File: [`Gen_19_NEURO_WT.ptfx`](Generators/Synth/Gen_19_NEURO_WT.ptfx)
+File: [`Gen_19_NEURO_WT.ptfx`](Effects/Generators/Synth/Gen_19_NEURO_WT.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ ☕ (5/5)** — provisional allowance: about 1–3 minutes or longer; see the [coffee guide](#generation-time-the-coffee-guide). Window × Frames sets the output size; shaping complexity also affects the wait.
 
@@ -773,7 +777,7 @@ File: [`Gen_19_NEURO_WT.ptfx`](Generators/Synth/Gen_19_NEURO_WT.ptfx)
 
 ### REESE
 
-File: [`Gen_20_REESE.ptfx`](Generators/Synth/Gen_20_REESE.ptfx)
+File: [`Gen_20_REESE.ptfx`](Effects/Generators/Synth/Gen_20_REESE.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Layered oscillators and longer samples increase the work.
 
@@ -812,7 +816,7 @@ File: [`Gen_20_REESE.ptfx`](Generators/Synth/Gen_20_REESE.ptfx)
 
 ### SUPERSAW
 
-File: [`Gen_21_SUPERSAW.ptfx`](Generators/Synth/Gen_21_SUPERSAW.ptfx)
+File: [`Gen_21_SUPERSAW.ptfx`](Effects/Generators/Synth/Gen_21_SUPERSAW.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ ☕ (5/5)** — provisional allowance: about 1–3 minutes or longer; see the [coffee guide](#generation-time-the-coffee-guide). Layered oscillators and longer samples increase the work.
 
@@ -860,7 +864,7 @@ A 4-piece layout leaves more room per hit than an 8-piece layout. Kit names and 
 
 ### BASE
 
-File: [`Gen_Drum_1_Base.ptfx`](Generators/Drum/Gen_Drum_1_Base.ptfx)
+File: [`Gen_Drum_1_Base.ptfx`](Effects/Generators/Drum/Gen_Drum_1_Base.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -893,7 +897,7 @@ File: [`Gen_Drum_1_Base.ptfx`](Generators/Drum/Gen_Drum_1_Base.ptfx)
 
 ### TONE
 
-File: [`Gen_Drum_2_Tone.ptfx`](Generators/Drum/Gen_Drum_2_Tone.ptfx)
+File: [`Gen_Drum_2_Tone.ptfx`](Effects/Generators/Drum/Gen_Drum_2_Tone.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -935,7 +939,7 @@ File: [`Gen_Drum_2_Tone.ptfx`](Generators/Drum/Gen_Drum_2_Tone.ptfx)
 
 ### CHIP
 
-File: [`Gen_Drum_3_Chip.ptfx`](Generators/Drum/Gen_Drum_3_Chip.ptfx)
+File: [`Gen_Drum_3_Chip.ptfx`](Effects/Generators/Drum/Gen_Drum_3_Chip.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -977,7 +981,7 @@ File: [`Gen_Drum_3_Chip.ptfx`](Generators/Drum/Gen_Drum_3_Chip.ptfx)
 
 ### FM
 
-File: [`Gen_Drum_4_FM.ptfx`](Generators/Drum/Gen_Drum_4_FM.ptfx)
+File: [`Gen_Drum_4_FM.ptfx`](Effects/Generators/Drum/Gen_Drum_4_FM.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1019,7 +1023,7 @@ File: [`Gen_Drum_4_FM.ptfx`](Generators/Drum/Gen_Drum_4_FM.ptfx)
 
 ### PHASE
 
-File: [`Gen_Drum_5_Phase.ptfx`](Generators/Drum/Gen_Drum_5_Phase.ptfx)
+File: [`Gen_Drum_5_Phase.ptfx`](Effects/Generators/Drum/Gen_Drum_5_Phase.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1061,7 +1065,7 @@ File: [`Gen_Drum_5_Phase.ptfx`](Generators/Drum/Gen_Drum_5_Phase.ptfx)
 
 ### SIX
 
-File: [`Gen_Drum_6_Six.ptfx`](Generators/Drum/Gen_Drum_6_Six.ptfx)
+File: [`Gen_Drum_6_Six.ptfx`](Effects/Generators/Drum/Gen_Drum_6_Six.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1094,7 +1098,7 @@ File: [`Gen_Drum_6_Six.ptfx`](Generators/Drum/Gen_Drum_6_Six.ptfx)
 
 ### SEVEN
 
-File: [`Gen_Drum_7_Seven.ptfx`](Generators/Drum/Gen_Drum_7_Seven.ptfx)
+File: [`Gen_Drum_7_Seven.ptfx`](Effects/Generators/Drum/Gen_Drum_7_Seven.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1127,7 +1131,7 @@ File: [`Gen_Drum_7_Seven.ptfx`](Generators/Drum/Gen_Drum_7_Seven.ptfx)
 
 ### EIGHT
 
-File: [`Gen_Drum_8_Eight.ptfx`](Generators/Drum/Gen_Drum_8_Eight.ptfx)
+File: [`Gen_Drum_8_Eight.ptfx`](Effects/Generators/Drum/Gen_Drum_8_Eight.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1166,7 +1170,7 @@ File: [`Gen_Drum_8_Eight.ptfx`](Generators/Drum/Gen_Drum_8_Eight.ptfx)
 
 ### NINE
 
-File: [`Gen_Drum_9_Nine.ptfx`](Generators/Drum/Gen_Drum_9_Nine.ptfx)
+File: [`Gen_Drum_9_Nine.ptfx`](Effects/Generators/Drum/Gen_Drum_9_Nine.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1199,7 +1203,7 @@ File: [`Gen_Drum_9_Nine.ptfx`](Generators/Drum/Gen_Drum_9_Nine.ptfx)
 
 ### WAVE
 
-File: [`Gen_Drum_10_Wave.ptfx`](Generators/Drum/Gen_Drum_10_Wave.ptfx)
+File: [`Gen_Drum_10_Wave.ptfx`](Effects/Generators/Drum/Gen_Drum_10_Wave.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ ☕ (5/5)** — provisional allowance: about 1–3 minutes or longer; see the [coffee guide](#generation-time-the-coffee-guide). Renders a complete chain of drum voices; longer slots increase the work.
 
@@ -1248,7 +1252,7 @@ These make one hit at a time, ready for normal one-shot sample playback. There i
 
 ### KICK
 
-File: [`Gen_Perc_01_Kick.ptfx`](Generators/Percussion/Gen_Perc_01_Kick.ptfx)
+File: [`Gen_Perc_01_Kick.ptfx`](Effects/Generators/Percussion/Gen_Perc_01_Kick.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1281,7 +1285,7 @@ File: [`Gen_Perc_01_Kick.ptfx`](Generators/Percussion/Gen_Perc_01_Kick.ptfx)
 
 ### SNARE
 
-File: [`Gen_Perc_02_Snare.ptfx`](Generators/Percussion/Gen_Perc_02_Snare.ptfx)
+File: [`Gen_Perc_02_Snare.ptfx`](Effects/Generators/Percussion/Gen_Perc_02_Snare.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1314,7 +1318,7 @@ File: [`Gen_Perc_02_Snare.ptfx`](Generators/Percussion/Gen_Perc_02_Snare.ptfx)
 
 ### CLAP
 
-File: [`Gen_Perc_03_Clap.ptfx`](Generators/Percussion/Gen_Perc_03_Clap.ptfx)
+File: [`Gen_Perc_03_Clap.ptfx`](Effects/Generators/Percussion/Gen_Perc_03_Clap.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1347,7 +1351,7 @@ File: [`Gen_Perc_03_Clap.ptfx`](Generators/Percussion/Gen_Perc_03_Clap.ptfx)
 
 ### HAT
 
-File: [`Gen_Perc_04_Hat.ptfx`](Generators/Percussion/Gen_Perc_04_Hat.ptfx)
+File: [`Gen_Perc_04_Hat.ptfx`](Effects/Generators/Percussion/Gen_Perc_04_Hat.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1380,7 +1384,7 @@ File: [`Gen_Perc_04_Hat.ptfx`](Generators/Percussion/Gen_Perc_04_Hat.ptfx)
 
 ### TOM
 
-File: [`Gen_Perc_05_Tom.ptfx`](Generators/Percussion/Gen_Perc_05_Tom.ptfx)
+File: [`Gen_Perc_05_Tom.ptfx`](Effects/Generators/Percussion/Gen_Perc_05_Tom.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1413,7 +1417,7 @@ File: [`Gen_Perc_05_Tom.ptfx`](Generators/Percussion/Gen_Perc_05_Tom.ptfx)
 
 ### CONGA
 
-File: [`Gen_Perc_06_Conga.ptfx`](Generators/Percussion/Gen_Perc_06_Conga.ptfx)
+File: [`Gen_Perc_06_Conga.ptfx`](Effects/Generators/Percussion/Gen_Perc_06_Conga.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1446,7 +1450,7 @@ File: [`Gen_Perc_06_Conga.ptfx`](Generators/Percussion/Gen_Perc_06_Conga.ptfx)
 
 ### RIM
 
-File: [`Gen_Perc_07_Rim.ptfx`](Generators/Percussion/Gen_Perc_07_Rim.ptfx)
+File: [`Gen_Perc_07_Rim.ptfx`](Effects/Generators/Percussion/Gen_Perc_07_Rim.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1479,7 +1483,7 @@ File: [`Gen_Perc_07_Rim.ptfx`](Generators/Percussion/Gen_Perc_07_Rim.ptfx)
 
 ### CLAVES
 
-File: [`Gen_Perc_08_Claves.ptfx`](Generators/Percussion/Gen_Perc_08_Claves.ptfx)
+File: [`Gen_Perc_08_Claves.ptfx`](Effects/Generators/Percussion/Gen_Perc_08_Claves.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1512,7 +1516,7 @@ File: [`Gen_Perc_08_Claves.ptfx`](Generators/Percussion/Gen_Perc_08_Claves.ptfx)
 
 ### COWBELL
 
-File: [`Gen_Perc_09_Cowbell.ptfx`](Generators/Percussion/Gen_Perc_09_Cowbell.ptfx)
+File: [`Gen_Perc_09_Cowbell.ptfx`](Effects/Generators/Percussion/Gen_Perc_09_Cowbell.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1545,7 +1549,7 @@ File: [`Gen_Perc_09_Cowbell.ptfx`](Generators/Percussion/Gen_Perc_09_Cowbell.ptf
 
 ### BELL
 
-File: [`Gen_Perc_10_Bell.ptfx`](Generators/Percussion/Gen_Perc_10_Bell.ptfx)
+File: [`Gen_Perc_10_Bell.ptfx`](Effects/Generators/Percussion/Gen_Perc_10_Bell.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1578,7 +1582,7 @@ File: [`Gen_Perc_10_Bell.ptfx`](Generators/Percussion/Gen_Perc_10_Bell.ptfx)
 
 ### CYMBAL
 
-File: [`Gen_Perc_11_Cymbal.ptfx`](Generators/Percussion/Gen_Perc_11_Cymbal.ptfx)
+File: [`Gen_Perc_11_Cymbal.ptfx`](Effects/Generators/Percussion/Gen_Perc_11_Cymbal.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1611,7 +1615,7 @@ File: [`Gen_Perc_11_Cymbal.ptfx`](Generators/Percussion/Gen_Perc_11_Cymbal.ptfx)
 
 ### CRASH
 
-File: [`Gen_Perc_12_Crash.ptfx`](Generators/Percussion/Gen_Perc_12_Crash.ptfx)
+File: [`Gen_Perc_12_Crash.ptfx`](Effects/Generators/Percussion/Gen_Perc_12_Crash.ptfx)
 
 **Generation speed: ☕ ☕ ☕ (3/5)** — provisional allowance: about 15–30 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1644,7 +1648,7 @@ File: [`Gen_Perc_12_Crash.ptfx`](Generators/Percussion/Gen_Perc_12_Crash.ptfx)
 
 ### RIDE
 
-File: [`Gen_Perc_13_Ride.ptfx`](Generators/Percussion/Gen_Perc_13_Ride.ptfx)
+File: [`Gen_Perc_13_Ride.ptfx`](Effects/Generators/Percussion/Gen_Perc_13_Ride.ptfx)
 
 **Generation speed: ☕ ☕ ☕ ☕ (4/5)** — provisional allowance: about 30–60 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1677,7 +1681,7 @@ File: [`Gen_Perc_13_Ride.ptfx`](Generators/Percussion/Gen_Perc_13_Ride.ptfx)
 
 ### MARACAS
 
-File: [`Gen_Perc_14_Maracas.ptfx`](Generators/Percussion/Gen_Perc_14_Maracas.ptfx)
+File: [`Gen_Perc_14_Maracas.ptfx`](Effects/Generators/Percussion/Gen_Perc_14_Maracas.ptfx)
 
 **Generation speed: ☕ (1/5)** — provisional allowance: under 5 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
@@ -1710,7 +1714,7 @@ File: [`Gen_Perc_14_Maracas.ptfx`](Generators/Percussion/Gen_Perc_14_Maracas.ptf
 
 ### ZAP
 
-File: [`Gen_Perc_15_Zap.ptfx`](Generators/Percussion/Gen_Perc_15_Zap.ptfx)
+File: [`Gen_Perc_15_Zap.ptfx`](Effects/Generators/Percussion/Gen_Perc_15_Zap.ptfx)
 
 **Generation speed: ☕ ☕ (2/5)** — provisional allowance: about 5–15 seconds; see the [coffee guide](#generation-time-the-coffee-guide). One hit at a time; model choice and tail length change the workload.
 
